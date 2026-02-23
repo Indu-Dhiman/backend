@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Success</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #102a43;
+    }
+
+    .success-container {
+      background: white;
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+      animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    @keyframes popIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.9);
+      }
+
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    .icon {
+      width: 64px;
+      height: 64px;
+      background-color: #e3f8ec;
+      color: #12b76a;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 32px;
+      margin: 0 auto 20px auto;
+    }
+
+    h2 {
+      margin-bottom: 16px;
+      font-weight: 600;
+      font-size: 24px;
+      color: #102a43;
+    }
+
+    .details {
+      background-color: #f0f4f8;
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 24px;
+      text-align: left;
+    }
+
+    .details p {
+      margin-bottom: 8px;
+      font-size: 15px;
+      color: #334e68;
+    }
+
+    .details p:last-child {
+      margin-bottom: 0;
+    }
+
+    .details span {
+      font-weight: 600;
+      color: #102a43;
+    }
+
+    a.button {
+      display: inline-block;
+      width: 100%;
+      padding: 14px;
+      background-color: #f0f4f8;
+      color: #334e68;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    a.button:hover {
+      background-color: #e2e8f0;
+      color: #102a43;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="success-container">
+    <div class="icon">✓</div>
+    <h2>Message Sent!</h2>
+
+    <div class="details">
+      <p><span>Name:</span>
+        <%= name %>
+      </p>
+      <p><span>Email:</span>
+        <%= email %>
+      </p>
+    </div>
+
+    <a href="/" class="button">Go Back</a>
+  </div>
+
+</body>
+
+</html>
